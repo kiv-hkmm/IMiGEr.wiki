@@ -20,16 +20,15 @@ Environment variables:
 
 # Optional Configuration
 When application is not running on localhost you need to change `APP_HOME_URL` in `sources/imiger-core/src/main/webapp/WEB-INF/web.xml`
-Database configuration is in  `sources/imiger-core/src/main/resources/mybatis-config.xml` where you can change:
-* schema
-* creadentials
-* database url
+
 # Get started in IntelliJ IDEA
 This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
 1. Open `sources` directory in IntelliJ
 2. Build configuration:
    a. Open `Run -> Edit Configurations`
+
    b. Add new configuration: `+ button -> Tomcat Server -> Local`
+
    c. On Server tab `Configue` Application Server
    ![IntelliJ application server configuration](https://github.com/ReliSA/IMiGEr/blob/ec5ec4d71f3cb89bf2a5869997d8664ca1295761/documents/wiki%20images/application_server_config.png)
 
@@ -39,8 +38,8 @@ This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
 
    f. On Server tab `Before launch -> + button -> Run maven goal -> Command Line -> Install` 
 
-   e. On Deployment tab `+ button -> External Source -> Path to imiger.war`
    g. On Deployment tab `+ button -> External Source -> Path to imiger.war`
 
-   f. On Deployment tab `Application context` = `/imiger`
    h. On Deployment tab `Application context` = `/imiger`
+
+   i. On Startup/Connection fill envoronment variables
