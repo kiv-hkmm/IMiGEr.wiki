@@ -8,7 +8,9 @@
 
 ## Build
 `cd sources`
+
 `mvn clean install`
+
 This sequence creates `war` file `sources/imiger-core/target/imiger.war` which can be deployed directly to Tomcat
 
 # Initialize Database
