@@ -5,9 +5,6 @@
 * `NPM`
 * `Tomcat` (tested on version 8.5)
 * `MySql server`
-## Download JS libs:
-`cd sources/imiger-core/src/main/webapp`
-`npm install`
 ## Build
 `cd sources`
 `mvn clean install`
