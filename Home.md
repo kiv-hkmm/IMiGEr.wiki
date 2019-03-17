@@ -6,14 +6,13 @@
 * `Tomcat` (tested on version 8.5)
 * `MySql`/`MariaDB` server
 
-## Build
 `cd sources`
 
 `mvn clean install`
 
 This sequence creates `war` file `sources/imiger-core/target/imiger.war` which can be deployed directly to Tomcat
 
-# Initialize Database
+# Database Confuguration
 Environment variables:
 * JDBC_DATABASE_PASSWORD
 * JDBC_DATABASE_USERNAME
