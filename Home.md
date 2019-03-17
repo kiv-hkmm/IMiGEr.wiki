@@ -4,15 +4,20 @@
 * `Maven`
 * `NPM`
 * `Tomcat` (tested on version 8.5)
-* `MySql server`
+* `MySql`/`MariaDB` server
+
 ## Build
 `cd sources`
 `mvn clean install`
 This sequence creates `war` file `sources/imiger-core/target/imiger.war` which can be deployed directly to Tomcat
+
 # Initialize Database
-By default `visualization_tool` schema is required and username and password are `admin` `admin`
-Default parameters can be changed in file: `sources/imiger-core/src/main/resources/mybatis-config.xml`
-Before run you need to create tables in `visualization_tool` schema with script: `sources/imiger-core/create_table.sql`
+Environment variables:
+* JDBC_DATABASE_PASSWORD
+* JDBC_DATABASE_USERNAME
+* JDBC_DATABASE_URL (example: `jdbc:mysql://localhost/db_name?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC`
+* (optional) INIT_DB=true – will automatically execute db init script `sources/imiger-core/src/main/resources/create_table.sql`
+
 # Optional Configuration
 When application is not running on localhost you need to change `APP_HOME_URL` in `sources/imiger-core/src/main/webapp/WEB-INF/web.xml`
 Database configuration is in  `sources/imiger-core/src/main/resources/mybatis-config.xml` where you can change:
