@@ -20,9 +20,6 @@ Environment variables:
 * JDBC_DATABASE_URL (example: `jdbc:mysql://localhost/db_name?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC`
 * (optional) INIT_DB=true – will automatically execute db init script `sources/imiger-core/src/main/resources/create_table.sql`
 
-# Optional Configuration
-When application is not running on localhost you need to change `APP_HOME_URL` in `sources/imiger-core/src/main/webapp/WEB-INF/web.xml`
-
 # Get started in IntelliJ IDEA
 This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
 1. Open `sources` directory in IntelliJ
