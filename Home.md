@@ -41,3 +41,9 @@ This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
    h. On Deployment tab `Application context` = `/imiger`
 
    i. On Startup/Connection fill envoronment variables
+
+# UI Tests
+* install Python with pip
+* `pip install robotframework`
+* `pip install robotframework-seleniumlibrary`
+* install chrome driver
